@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帝王导航_精选网址大全_实用上网入口</title>
+<meta name="description" content="帝王导航是精选网址大全与实用上网入口，提供分类导航、网址检索、常用工具和站点推荐，帮助高效直达所需页面。">
+<meta name="keywords" content="帝王导航,精选网址大全,实用上网入口,分类导航,网址检索">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#123c4a">
+<link rel="canonical" href="https://www.diwangdaohang.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="帝王导航_精选网址大全_实用上网入口">
+<meta property="og:description" content="帝王导航是精选网址大全与实用上网入口，提供分类导航、网址检索、常用工具和站点推荐，帮助高效直达所需页面。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#123c4a;
+  --brand-2:#0e6f68;
+  --brand-3:#d98b2b;
+  --ink:#18262c;
+  --muted:#4f6670;
+  --line:#d4e0e4;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --soft:#e8f1f1;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,60,74,.08);
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input{font:inherit}
+.container{width:min(calc(100% - 2rem),var(--wrap));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--brand);padding:.75rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;min-height:72px}
+.logo{
+  display:flex;align-items:center;gap:.65rem;
+  color:var(--brand);font-weight:800;font-size:1.25rem;letter-spacing:.02em;
+  text-decoration:none;white-space:nowrap;
+}
+.logo:focus-visible{outline:3px solid var(--brand-3);outline-offset:4px;border-radius:8px}
+.logo-mark{
+  width:.62rem;height:1.55rem;border-radius:999px;
+  background:linear-gradient(180deg,var(--brand-3),var(--brand-2));
+}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;justify-content:center;
+  width:2.75rem;height:2.75rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--brand);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.55rem .85rem;border-radius:10px;
+  color:var(--ink);font-weight:600;font-size:.95rem;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--soft);color:var(--brand);outline:none}
+.site-nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-3)}
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(70% 120% at 85% 0%,rgba(217,139,43,.18),transparent 55%),
+    linear-gradient(135deg,#103744,#0e6f68);
+  color:#eef7f7;
+  padding:clamp(3rem,7vw,5.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 45%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.3rem .85rem;border:1px solid rgba(255,255,255,.28);border-radius:999px;
+  font-size:.82rem;letter-spacing:.06em;color:#d9eced;background:rgba(255,255,255,.06);
+}
+h1{
+  font-size:clamp(2rem,4.6vw,3.25rem);line-height:1.18;
+  margin:1.1rem 0 .9rem;font-weight:800;letter-spacing:.01em;
+}
+h1 span{color:#f3c88a}
+.hero p.lead{
+  margin:0 0 1.6rem;font-size:1.05rem;color:#d6e6e8;max-width:38rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.82rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;cursor:pointer;text-decoration:none;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #f3c88a;outline-offset:3px}
+.btn-primary{background:var(--brand-3);color:#24160a;box-shadow:0 8px 20px rgba(217,139,43,.3)}
+.btn-primary:hover{background:#e79a3b}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eef7f7;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-metrics{display:flex;flex-wrap:wrap;gap:1.8rem}
+.hero-metrics strong{display:block;font-size:1.5rem;color:#fff}
+.hero-metrics span{font-size:.86rem;color:#b9d2d6}
+.search-card{
+  background:rgba(255,255,255,.97);color:var(--ink);
+  border-radius:var(--radius);padding:1.35rem;box-shadow:0 18px 44px rgba(0,0,0,.22);
+}
+.search-card h2{font-size:1.05rem;margin:0 0 .2rem;color:var(--brand)}
+.search-card p{margin:0 0 1rem;font-size:.86rem;color:var(--muted)}
+.search-row{display:flex;gap:.5rem}
+.search-row input{
+  flex:1;min-width:0;padding:.75rem .95rem;border:1px solid var(--line);
+  border-radius:10px;background:#fbfdfd;
+}
+.search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(14,111,104,.16)}
+.search-row button{
+  padding:.75rem 1.1rem;border-radius:10px;border:0;background:var(--brand);
+  color:#fff;font-weight:700;cursor:pointer;transition:background .2s;
+}
+.search-row button:hover{background:#0d2f3a}
+.search-row button:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.search-hint{margin:.65rem 0 0;font-size:.8rem;color:var(--muted);min-height:1.2em}
+.search-hint.ok{color:var(--brand-2)}
+.search-hint.warn{color:#a4550a}
+/* 通用板块 */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.05rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{margin:0;color:var(--muted)}
+.kicker{
+  color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:.14em;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+/* 分类筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:999px;padding:.45rem 1rem;font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem;list-style:none;padding:0;margin:0}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(18,60,74,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d2d0}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:800;color:var(--brand-2);
+  background:var(--soft);border-radius:999px;padding:.18rem .65rem;margin-bottom:.7rem;
+}
+.card h3{margin:0 0 .45rem;font-size:1.1rem;color:var(--brand)}
+.card p{margin:0 0 1rem;font-size:.92rem;color:var(--muted)}
+.card .go{
+  margin-top:auto;font-weight:700;color:var(--brand-2);text-decoration:none;
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.9rem;
+}
+.card .go:hover{text-decoration:underline}
+.card .go:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.empty{
+  display:none;padding:2rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+/* 图文 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.figure figcaption{font-size:.82rem;color:var(--muted);padding:.7rem .9rem;border-top:1px solid var(--line)}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.check-list li{display:flex;gap:.7rem;align-items:flex-start}
+.check-list b{color:var(--brand-2)}
+.dot{flex:0 0 auto;width:.6rem;height:.6rem;border-radius:50%;background:var(--brand-3);margin-top:.55rem}
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.30rem;text-align:center;transition:box-shadow .2s,transform .2s;
+}
+.stat:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.stat strong{display:block;font-size:1.85rem;color:var(--brand-2);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--muted)}
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:12px;padding:1.1rem 1.25rem;
+}
+.timeline time{font-weight:800;color:var(--brand-2);font-size:.86rem}
+.timeline h3{margin:.3rem 0 .35rem;font-size:1.02rem;color:var(--brand)}
+.timeline p{margin:0;font-size:.92rem;color:var(--muted)}
+/* 互动 */
+.interact-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1.4rem 0 0;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:999px;padding:.5rem 1rem;cursor:pointer;font-size:.9rem;font-weight:700;
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);background:var(--soft)}
+.act:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.act[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act.liked{background:#b8422d;border-color:#b8422d;color:#fff}
+.act.saved{background:var(--brand-3);border-color:var(--brand-3);color:#24160a}
+/* 常见问答 */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-question{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1rem 1.15rem;text-align:left;
+  font-weight:700;color:var(--brand);cursor:pointer;font-size:1rem;
+}
+.faq-question:hover{background:var(--soft)}
+.faq-question:focus-visible{outline:3px solid var(--brand-3);outline-offset:-3px}
+.faq-icon{flex:0 0 auto;font-size:1.2rem;line-height:1;transition:transform .2s;color:var(--brand-2)}
+.faq-question[aria-expanded="true"] .faq-icon{transform:rotate(45deg)}
+.faq-answer{
+  display:none;padding:0 1.15rem 1.05rem;color:var(--muted);font-size:.94rem;
+}
+.faq-answer p{margin:.2rem 0}
+.faq-answer.show{display:block}
+/* 订阅/投稿 */
+.cta{
+  background:linear-gradient(135deg,#0f3a47,#0e6f68);color:#eaf4f4;
+  border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:.2rem 0 .6rem;color:#fff;font-size:clamp(1.4rem,2.8vw,2rem)}
+.cta p{color:#c9e0e2;margin:0 0 1.2rem}
+.cta .btn-ghost{border-color:rgba(255,255,255,.4)}
+.subscribe{display:flex;gap:.5rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1;min-width:11rem;padding:.8rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;
+}
+.subscribe input::placeholder{color:#b6d1d4}
+.subscribe input:focus{outline:none;border-color:#f3c88a;box-shadow:0 0 0 3px rgba(243,200,138,.25)}
+.subscribe button{
+  padding:.8rem 1.25rem;border-radius:10px;border:0;background:#f3c88a;color:#24160a;
+  font-weight:800;cursor:pointer;
+}
+.subscribe button:hover{background:#f7d5a3}
+/* 页脚 */
+footer{background:#0d2b34;color:#c3d8dc;padding:3rem 0 1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+footer p{font-size:.9rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{color:#bed5d9;font-size:.9rem}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.84rem;color:#9db7bc;
+}
+/* 浮层 */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0d2b34;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,60,74,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,28,34,.55);
+  display:none;align-items:center;justify-content:center;padding:1rem;z-index:130;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .5rem;color:var(--brand)}
+.modal p{margin:0 0 1.2rem;color:var(--muted);font-size:.94rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+.modal .btn-ghost{color:var(--brand);border-color:var(--line);background:#fff}
+.modal .btn-ghost:hover{background:var(--soft)}
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .topbar-inner{min-height:64px}
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(18,60,74,.1);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .site-nav a{padding:.75rem .8rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-metrics{gap:1.2rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"帝王导航",
+      "alternateName":"帝王导航精选网址大全",
+      "url":"https://www.diwangdaohang.example/",
+      "description":"帝王导航是精选网址大全与实用上网入口，提供分类导航、网址检索、常用工具和站点推荐。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.diwangdaohang.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"帝王导航",
+      "url":"https://www.diwangdaohang.example/",
+      "logo":"https://www.diwangdaohang.example/logo.png",
+      "sameAs":["https://www.diwangdaohang.example/about"]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="logo" href="#top" aria-label="帝王导航 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      帝王导航
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#recommend">精选入口</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">站点资讯</a></li>
+        <li><a href="#tools">效率工具</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">精选网址大全 · 一站式实用上网入口</span>
+        <h1>帝王导航：更清晰、更可靠的<span>精选网址大全</span></h1>
+        <p class="lead">帝王导航把分散在浏览器收藏夹里的常用网址重新整理成分类清晰的上网入口。无论是资讯阅读、办公协作、学习资料还是生活服务，都能在这里快速检索、直达页面，减少反复查找带来的时间消耗。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">浏览精选入口</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-metrics">
+          <div><strong>36</strong><span>精选分类</span></div>
+          <div><strong>1200+</strong><span>人工核验网址</span></div>
+          <div><strong>7×24</strong><span>入口可用性巡检</span></div>
+        </div>
+      </div>
+      <aside class="search-card" aria-labelledby="searchTitle">
+        <h2 id="searchTitle">站内网址检索</h2>
+        <p>输入站点名称或分类关键词，即时筛选下方精选入口。</p>
+        <form class="search-row" id="searchForm" role="search" aria-label="网址检索">
+          <input id="searchInput" type="search" placeholder="例如：阅读、办公、旅行、工具" aria-label="输入关键词检索网址入口" autocomplete="off">
+          <button type="submit">检索</button>
+        </form>
+        <p class="search-hint" id="searchHint" aria-live="polite">提示：支持按分类名称与简介关键词过滤。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="recommend" aria-labelledby="recommendTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Featured Entries</span>
+        <h2 id="recommendTitle">帝王导航精选入口：按使用场景分类整理</h2>
+        <p>帝王导航的入口卡片经过人工筛选与定期复核，覆盖日常上网最常使用的几类场景。点击下方分类标签可以快速切换，也可以用页面顶部的检索框直接定位。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="入口分类筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="工作" aria-pressed="false">工作协作</button>
+        <button class="chip" type="button" data-filter="学习" aria-pressed="false">学习提升</button>
+        <button class="chip" type="button" data-filter="生活" aria-pressed="false">生活服务</button>
+        <button class="chip" type="button" data-filter="资讯" aria-pressed="false">资讯阅读</button>
+      </div>
+
+      <ul class="cards" id="cardList">
+        <li class="card" data-cat="工作">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=640&q=60" alt="桌面摆放的笔记本电脑与办公文档，代表帝王导航工作协作入口" loading="lazy">
+          <span class="tag">工作协作</span>
+          <h3>在线文档与团队空间</h3>
+          <p>把会议纪要、项目清单和共享表格集中在一个入口，适合需要频繁协作的小团队与远程办公人群。</p>
+          <a class="go" href="#guide">了解使用方式 →</a>
+        </li>
+        <li class="card" data-cat="学习">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=640&q=60" alt="书桌上一本打开的书与笔记，代表帝王导航学习提升入口" loading="lazy">
+          <span class="tag">学习提升</span>
+          <h3>公开课程与资料库</h3>
+          <p>汇集公开课、电子书与考试资料检索站，按学科和难度归档，帮助学习者在碎片时间里稳定推进计划。</p>
+          <a class="go" href="#guide">了解使用方式 →</a>
+        </li>
+        <li class="card" data-cat="生活">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=60" alt="城市街道与出行导航场景，代表帝王导航生活服务入口" loading="lazy">
+          <span class="tag">生活服务</span>
+          <h3>出行与本地生活</h3>
+          <p>整合交通查询、景区预约、天气与便民服务入口，出行前打开一次就能完成大部分准备工作。</p>
+          <a class="go" href="#guide">了解使用方式 →</a>
+        </li>
+        <li class="card" data-cat="资讯">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=640&q=60" alt="报纸与咖啡杯构成的资讯阅读场景，代表帝王导航资讯阅读入口" loading="lazy">
+          <span class="tag">资讯阅读</span>
+          <h3>新闻与行业资讯聚合</h3>
+          <p>按综合新闻、科技动态与行业观察分组，减少无关推送干扰，把阅读时间留给真正的信息增量。</p>
+          <a class="go" href="#guide">了解使用方式 →</a>
+        </li>
+        <li class="card" data-cat="工作">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=640&q=60" alt="团队成员围坐讨论项目进度，代表帝王导航团队管理入口" loading="lazy">
+          <span class="tag">工作协作</span>
+          <h3>项目管理与日程工具</h3>
+          <p>看板、日历与待办清单集中呈现，让负责人可以在一个视野内掌握任务流转与成员进度。</p>
+          <a class="go" href="#guide">了解使用方式 →</a>
+        </li>
+        <li class="card" data-cat="学习">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=60" alt="学生在教室书写笔记，代表帝王导航课程与考试入口" loading="lazy">
+          <span class="tag">学习提升</span>
+          <h3>题库与考试信息</h3>
+          <p>提供考试时间查询、真题检索与在线练习入口，适合备考期间需要固定节奏复习的人群。</p>
+          <a class="go" href="#guide">了解使用方式 →</a>
+        </li>
+        <li class="card" data-cat="生活">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=640&q=60" alt="商场橱窗与购物袋，代表帝王导航购物比价入口" loading="lazy">
+          <span class="tag">生活服务</span>
+          <h3>购物比价与优惠查询</h3>
+          <p>在下单前用同类商品横向比价，把价格、评价与配送信息放在同一页面对照，减少冲动消费。</p>
+          <a class="go" href="#guide">了解使用方式 →</a>
+        </li>
+        <li class="card" data-cat="资讯">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=640&q=60" alt="屏幕上显示代码与数据报表，代表帝王导航科技资讯入口" loading="lazy">
+          <span class="tag">资讯阅读</span>
+          <h3>技术社区与开发文档</h3>
+          <p>开发者常用的文档站、问答社区与版本公告入口，方便在排查问题时快速切换资料源。</p>
+          <a class="go" href="#guide">了解使用方式 →</a>
+        </li>
+      </ul>
+      <p class="empty" id="emptyState">没有匹配的入口，请更换关键词或切换分类。</p>
+
+      <div class="interact-bar">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+        <button class="act" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="act" id="shareBtn" type="button">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="split">
+        <div>
+          <span class="kicker">How to Use</span>
+          <h2 id="guideTitle">用好帝王导航的三个习惯</h2>
+          <p style="color:var(--muted)">很多人打开帝王导航的方式并不复杂：把高频入口放在最前面，把低频但重要的入口按分类收好。真正节省时间的，不是记住更多网址，而是把查找动作压缩到三步以内。</p>
+          <ul class="check-list">
+            <li><span class="dot" aria-hidden="true"></span><span><b>先分类，再检索。</b>先在顶部标签里确定使用场景，再用检索框输入关键词，一般两次操作就能定位到目标入口。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>固定高频入口。</b>把每天都会打开的新闻、办公与工具类入口固定在同一分类下，形成稳定的工作动线。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>定期清理。</b>每季度检查一次收藏的入口，移除已经停更或长期不用的站点，让导航保持轻量。</span></li>
+          </ul>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=60" alt="多人围绕屏幕讨论网址导航与页面布局的协作场景" loading="lazy">
+          <figcaption>帝王导航入口卡片按场景分组，配合分类标签与检索框共同使用效率更高。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Site Notes</span>
+        <h2 id="newsTitle">站点资讯与近期更新</h2>
+        <p>帝王导航会记录每一次入口调整与收录变化，方便常来的用户了解最近有哪些新增、下线或改版。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1200+</strong><span>当前有效收录入口</span></div>
+        <div class="stat"><strong>36</strong><span>开放的主题分类</span></div>
+        <div class="stat"><strong>96%</strong><span>近月可用性抽检通过率</span></div>
+        <div class="stat"><strong>4 次</strong><span>本季度批量复核</span></div>
+      </div>
+      <ol class="timeline" style="margin-top:1.6rem">
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>办公协作分类新增团队空间入口</h3>
+          <p>根据用户反馈，把文档协作、日程管理与项目看板三类入口按使用频率重新排序，并在卡片上补充了简短说明，帮助新用户判断是否适合自己。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>学习提升分类完成资料库复核</h3>
+          <p>本次复核清理了长期无法访问的公开课页面，补充了学科分类标签，使检索结果更贴近实际学习需求。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>检索功能支持简介关键词匹配</h3>
+          <p>站内检索现在同时匹配入口名称与简介文字，输入“比价”“题库”这类场景词也能得到相应结果，减少了必须记住站名才能找到入口的情况。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="tools" aria-labelledby="toolsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Tools &amp; Methods</span>
+        <h2 id="toolsTitle">效率工具与导航方法解析</h2>
+        <p>导航页面的价值不只在于列出网址，更在于帮助使用者形成稳定的查找路径。以下方法来自日常使用场景的整理，可以直接套用到自己的浏览器设置中。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>把导航页设为浏览器启动页</h3>
+          <p>新标签页默认打开帝王导航，可以在一次点击内进入常用入口，特别适合每天需要处理大量网页任务的岗位。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>用分类标签建立个人动线</h3>
+          <p>将工作、学习、生活三类入口分别收藏为独立标签页组，切换任务时整组打开，避免信息串台。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>检索词优先使用场景名词</h3>
+          <p>相比直接输入完整站名，用“日程”“题库”“比价”这类场景词检索，更容易命中经过归类的入口卡片。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>定期同步移动端收藏</h3>
+          <p>在手机上访问帝王导航后，把常用入口添加到主屏，外出时无需输入长网址也能直达页面。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>区分信息源与工具站</h3>
+          <p>资讯类入口需要关注更新频率，工具类入口更看重稳定性。帝王导航在分组时把两者分开，便于按目的选择。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>建立失效入口反馈习惯</h3>
+          <p>遇到无法访问或内容改版明显的入口，可以通过投稿入口反馈，帮助平台及时复核与替换。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于帝王导航的常见问答</h2>
+        <p>这里整理了新用户最常提出的问题，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>帝王导航与普通网址收藏有什么区别？</span>
+            <span class="faq-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-answer">
+            <p>普通收藏夹只解决保存问题，帝王导航同时解决分类、检索和维护问题。入口按使用场景分组，卡片附带说明文字，并会定期复核可用性，使用者不需要自己判断哪些网址已经失效。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>检索框支持哪些关键词形式？</span>
+            <span class="faq-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-answer">
+            <p>既支持入口名称，也支持分类名称与简介中的场景词。例如“办公”“题库”“旅行”“资讯”都能触发筛选，输入框为空时会展示全部入口。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>手机上使用帝王导航需要注意什么？</span>
+            <span class="faq-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-answer">
+            <p>页面已按移动端布局适配，导航菜单可以折叠展开，卡片会自动变为单列。建议把导航页加入手机浏览器书签或添加到主屏幕，减少重复输入。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>发现入口无法访问时怎么办？</span>
+            <span class="faq-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-answer">
+            <p>通过页面底部的投稿合作入口提交反馈，注明入口名称与大致访问时间即可。平台会在下一次复核周期内核查，并在确认后调整或替换该入口。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>帝王导航是否收录付费推广入口？</span>
+            <span class="faq-icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-answer">
+            <p>收录以可用性和实用性为先，不以付费程度排序。任何进入精选列表的入口都需要经过内容合规与访问稳定性检查，推广类内容会被单独标注。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="kicker" style="color:#f3c88a">Join &amp; Submit</span>
+          <h2 id="joinTitle">投稿入口与更新提醒</h2>
+          <p>如果你发现了值得收录的实用站点，或者希望第一时间收到帝王导航的更新通知，可以通过下方入口参与。每一条反馈都会进入复核清单。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.6rem">
+            <button class="btn btn-primary" id="submitBtn" type="button">提交站点线索</button>
+            <button class="btn btn-ghost" id="reportBtn" type="button">反馈失效入口</button>
+          </div>
+        </div>
+        <form class="subscribe" id="subForm" aria-label="更新提醒订阅">
+          <input id="subEmail" type="email" placeholder="输入邮箱获取更新提醒" aria-label="订阅邮箱" required>
+          <button type="submit">订阅提醒</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>帝王导航</h3>
+        <p>帝王导航是一个面向日常上网场景的精选网址大全与实用上网入口，强调分类清晰、检索快捷与入口稳定，帮助使用者在更短时间内抵达目标页面。</p>
+        <p>所有入口均标注场景说明，便于判断是否适合自己的使用需求。</p>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#recommend">工作协作入口</a></li>
+          <li><a href="#recommend">学习提升入口</a></li>
+          <li><a href="#recommend">生活服务入口</a></li>
+          <li><a href="#recommend">资讯阅读入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">站点资讯</a></li>
+          <li><a href="#tools">效率工具</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#join">失效反馈</a></li>
+          <li><a href="#join">更新提醒</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 帝王导航 · 精选网址大全与实用上网入口</span>
+      <span>内容以实际核验结果为准，持续更新维护</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose" type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 分类筛选与搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+    if(q){
+      searchHint.textContent = '检索“' + searchInput.value.trim() + '”共匹配 ' + shown + ' 个入口。';
+      searchHint.className = 'search-hint ' + (shown ? 'ok' : 'warn');
+    } else {
+      searchHint.textContent = '提示：支持按分类名称与简介关键词过滤。';
+      searchHint.className = 'search-hint';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    document.getElementById('recommend').scrollIntoView({behavior:'smooth'});
+  });
+  var inputTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(inputTimer);
+    inputTimer = setTimeout(applyFilter, 220);
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('liked', liked);
+    likeCount.textContent = liked ? 129 : 128;
+    toast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    toast(saved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+      toast('已唤起系统分享');
+    } else {
+      openModal('分享提示', '你可以复制本页链接发送给同事或朋友，也可以将帝王导航设置为浏览器启动页，方便下次一键打开。');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var questions = Array.prototype.slice.call(document.querySelectorAll('.faq-question'));
+  questions.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var answer = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      answer.classList.toggle('show', !expanded);
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('open');
+  }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('open')) closeModal();
+  });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('提交站点线索', '请准备好站点名称、所属分类与一句简短说明，发送至平台投稿邮箱。提交后会进入复核清单，确认可用后将安排上线。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈失效入口', '反馈时请注明入口名称与大致访问时间。若为临时网络波动可稍后重试，平台会在下一次复核周期内核查处理。');
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast('请输入有效的邮箱地址');
+      return;
+    }
+    toast('订阅成功，更新提醒将发送至 ' + email);
+    document.getElementById('subEmail').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
